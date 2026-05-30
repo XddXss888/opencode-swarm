@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@opencode-ai/plugin": "1.15.4",
+    "@opencode-ai/sdk": "latest"
+  }
+}

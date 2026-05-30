@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.opencode/node_modules/
+
+# Swarm runtime state (generated at runtime)
+.swarm/
+logs/
+.worker-pids/
+.worker-pids.json
+.worktrees/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / tokens
+.env
+.env.*
+*.key
+*.pem
+auth.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Lock files (regenerated on install)
+.opencode/package-lock.json
